@@ -1,4 +1,4 @@
-# Mobile Solutions Academic Repository
+# Solutions Academic Repository
 
 This repository showcases my journey and work completed throughout the Mobile Solutions course/program.  It's a collection of projects, exercises, and explorations that demonstrate my growing understanding of mobile development principles and practices.
 
