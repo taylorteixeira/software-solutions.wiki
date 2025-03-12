@@ -30,7 +30,7 @@ The repository is organized into folders, typically one per project or major top
 
 To get started with a specific project, navigate to its folder and follow the instructions in the README file.  General steps might include:
 
-1. Clone the repository: `git clone https://github.com/taylorteixeira/mobile-solutions/`
+1. Clone the repository: `git clone https://github.com/taylorteixeira/software-solutions/`
 
 **Contributions:**
 
